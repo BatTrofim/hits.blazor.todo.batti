@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("TodoServerApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+674b9477057535537e7b2f9c84ed8e0b529a6161")]
 [assembly: System.Reflection.AssemblyProductAttribute("TodoServerApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("TodoServerApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -149,3 +149,5 @@ C:\Users\Lenovo\Desktop\hits.blazor.todo.batti\hits.blazor.todo.batti\TodoServer
 C:\Users\Lenovo\Desktop\hits.blazor.todo.batti\hits.blazor.todo.batti\TodoServerApp\obj\Debug\net8.0\TodoServerApp.pdb
 C:\Users\Lenovo\Desktop\hits.blazor.todo.batti\hits.blazor.todo.batti\TodoServerApp\obj\Debug\net8.0\TodoServerApp.genruntimeconfig.cache
 C:\Users\Lenovo\Desktop\hits.blazor.todo.batti\hits.blazor.todo.batti\TodoServerApp\obj\Debug\net8.0\ref\TodoServerApp.dll
+C:\Users\Lenovo\Desktop\hits.blazor.todo.batti\hits.blazor.todo.batti\TodoServerApp\obj\Debug\net8.0\TodoServerApp.sourcelink.json
+C:\Users\Lenovo\Desktop\hits.blazor.todo.batti\hits.blazor.todo.batti\TodoServerApp\obj\Debug\net8.0\scopedcss\Components\Pages\Tasks.razor.rz.scp.css
